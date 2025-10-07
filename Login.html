@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GetFit's | Login</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://kit.fontawesome.com/f30fac2c61.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="loginContainer">
+
+        <!-- Hero / Background -->
+        <section class="hero loginHero">
+            <div class="heroText">
+                <h1>Welcome to <span>GetFit's</span></h1>
+                <p>Sign in or create an account to start your fitness journey!</p>
+            </div>
+        </section>
+
+        <!-- Login / Sign Up Forms -->
+        <section class="authForms">
+            <div class="formContainer">
+                <!-- Login Form -->
+                <div class="formCard loginCard">
+                    <h2>Login</h2>
+                    <form>
+                        <input type="email" placeholder="Email" required>
+                        <input type="password" placeholder="Password" required>
+                        <button type="submit">Login</button>
+                    </form>
+                    <p>Don't have an account? <span id="showSignUp">Sign Up</span></p>
+                </div>
+
+                <!-- Sign Up Form -->
+                <div class="formCard signUpCard">
+                    <h2>Sign Up</h2>
+                    <form>
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="password" placeholder="Password" required>
+                        <input type="password" placeholder="Confirm Password" required>
+                        <button type="submit">Sign Up</button>
+                    </form>
+                    <p>Already have an account? <span id="showLogin">Login</span></p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        const loginCard = document.querySelector('.loginCard');
+        const signUpCard = document.querySelector('.signUpCard');
+        const showSignUp = document.getElementById('showSignUp');
+        const showLogin = document.getElementById('showLogin');
+
+        showSignUp.addEventListener('click', () => {
+            loginCard.style.display = 'none';
+            signUpCard.style.display = 'block';
+        });
+
+        showLogin.addEventListener('click', () => {
+            signUpCard.style.display = 'none';
+            loginCard.style.display = 'block';
+        });
+    </script>
+    <script src="index.js"></script>
+</body>
+</html>

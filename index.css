@@ -1,0 +1,926 @@
+/* ========== GLOBAL RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: rgb(1, 1, 14);
+  color: white;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* ========== NAVBAR ========== */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: rgba(1, 1, 14, 0.95);
+  box-shadow: 0 2px 6px rgba(36, 35, 35, 0.7);
+  z-index: 1000;
+  animation: fadeInDown 1s ease-in-out;
+}
+
+nav .logo {
+  font-size: 26px;
+  color: rgb(70, 243, 93);
+  font-weight: bold;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+}
+
+ul li {
+  list-style: none;
+}
+
+ul li a {
+  margin: 0 25px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+ul li a:hover {
+  color: rgb(94, 250, 94);
+  border-bottom: 2px solid rgb(75, 250, 75);
+}
+
+ul li button {
+  width: 100px;
+  height: 34px;
+  background-color: rgb(8, 192, 8);
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+ul li button:hover {
+  background-color: transparent;
+  border: 2px solid white;
+  color: rgb(32, 250, 32);
+  transform: scale(1.05);
+}
+
+/* ========== MAIN SECTION ========== */
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 120px;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.main img {
+  width: 55%;
+  margin-left: -150px;
+  animation: floatImage 4s ease-in-out infinite;
+}
+
+.mainText {
+  margin-left: 100px;
+  animation: slideInLeft 1s ease-out;
+}
+
+.mainText h1 {
+  font-size: 74px;
+  color: rgb(66, 255, 66);
+}
+
+.mainText h3 {
+  margin-top: 20px;
+  font-size: 23px;
+}
+
+.mainText p {
+  margin-top: 20px;
+  color: silver;
+  line-height: 1.6;
+}
+
+.mainText button {
+  margin-top: 30px;
+  width: 150px;
+  height: 45px;
+  border: none;
+  background-color: rgb(13, 194, 13);
+  color: white;
+  font-size: 20px;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.mainText button:hover {
+  border: 2px solid white;
+  background-color: transparent;
+  color: rgb(32, 250, 32);
+  transform: scale(1.05);
+}
+
+/* ========== PROGRAM SECTION ========== */
+.head {
+  text-align: center;
+  padding: 100px 20px 50px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.head span {
+  color: rgb(60, 250, 60);
+}
+
+.ourProgram {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  animation: fadeInUp 1.2s ease;
+}
+
+.ourProgram .crd {
+  margin: 20px;
+  transition: transform 0.5s ease;
+}
+
+.crd img {
+  width: 100%;
+  border-radius: 6px;
+  transition: 0.8s ease;
+}
+
+.crd img:hover {
+  transform: scale(1.05);
+}
+
+/* ========== PLANS SECTION ========== */
+.ourPlans {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 80px 20px;
+}
+
+.ourPlans .card {
+  width: 300px;
+  height: 450px;
+  background-color: rgb(25, 25, 26);
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  transition: 0.5s ease;
+  animation: fadeInUp 1s ease;
+}
+
+.ourPlans .card:hover {
+  background-color: black;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.ourPlans .card i {
+  font-size: 32px;
+  color: rgb(252, 165, 5);
+  margin-top: 20px;
+}
+
+.card h3 {
+  margin-top: 20px;
+  color: rgb(25, 252, 25);
+}
+
+.card h1 {
+  margin-top: 15px;
+  color: rgb(81, 241, 81);
+}
+
+.card p {
+  margin-top: 15px;
+  color: silver;
+}
+
+.card button {
+  margin-top: 20px;
+  width: 150px;
+  height: 40px;
+  background-color: #fa6604;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+.card button:hover {
+  border: 2px solid white;
+  color: rgb(0, 255, 0);
+  background-color: transparent;
+  transform: scale(1.05);
+}
+
+/* ========== CONTACT SECTION ========== */
+.connect {
+  text-align: center;
+  padding: 80px 20px;
+  animation: fadeIn 1.2s ease;
+}
+
+.connect .data {
+  border: 2px solid green;
+  width: 400px;
+  height: 250px;
+  padding: 20px;
+  margin: 30px auto;
+  border-radius: 6px;
+}
+
+.data input {
+  width: 90%;
+  padding: 10px;
+  font-size: 18px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+}
+
+.data button {
+  width: 95%;
+  height: 45px;
+  border: none;
+  background-color: rgb(16, 255, 16);
+  color: white;
+  font-size: 20px;
+  border-radius: 4px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.data button:hover {
+  border: 2px solid white;
+  background-color: transparent;
+  color: rgb(5, 252, 5);
+  transform: scale(1.05);
+}
+
+/* ========== BLOG SECTION ========== */
+.ourBlog {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 80px 20px;
+  gap: 25px;
+  animation: fadeInUp 1.2s ease;
+}
+
+.blogCard {
+  width: 300px;
+  background-color: rgb(44, 43, 43);
+  border-radius: 6px;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.blogCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+.blogCard img {
+  width: 100%;
+  display: block;
+}
+
+.blogCard .blogText {
+  padding: 15px;
+}
+
+.blogCard p {
+  color: silver;
+  margin-top: 10px;
+}
+
+.blogCard a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 14px;
+  background-color: green;
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.blogCard a:hover {
+  background-color: transparent;
+  border: 2px solid white;
+  color: rgb(32, 250, 32);
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px;
+  margin-top: 50px;
+  background-color: rgb(10, 10, 15);
+  box-shadow: 0 -2px 8px rgba(73, 72, 72, 0.5);
+}
+
+.footer .footerText {
+  margin: 20px 60px;
+  text-align: center;
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-80px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes floatImage {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+/* ========== SERVICE PAGE ========== */
+.serviceHero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              url('service-bg.jpg') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.heroText h1 {
+  font-size: 64px;
+  color: white;
+  animation: slideInLeft 1s ease;
+}
+
+.heroText span {
+  color: rgb(53, 255, 53);
+}
+
+.heroText p {
+  margin-top: 15px;
+  color: silver;
+  font-size: 18px;
+  animation: fadeInUp 1.3s ease;
+}
+
+/* ========== SERVICES SECTION ========== */
+.services {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 100px 20px;
+  background-color: rgb(12, 12, 20);
+  animation: fadeInUp 1s ease;
+}
+
+.serviceCard {
+  width: 270px;
+  background-color: rgb(25, 25, 26);
+  border-radius: 10px;
+  padding: 40px 20px;
+  text-align: center;
+  transition: all 0.4s ease;
+  animation: fadeIn 1.2s ease;
+}
+
+.serviceCard i {
+  font-size: 40px;
+  color: rgb(46, 255, 78);
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+}
+
+.serviceCard h2 {
+  color: rgb(53, 255, 53);
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.serviceCard p {
+  color: silver;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.serviceCard:hover {
+  background-color: black;
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(46, 255, 78, 0.2);
+}
+
+.serviceCard:hover i {
+  transform: rotate(15deg) scale(1.2);
+}
+
+/* ========== CTA SECTION ========== */
+.cta {
+  background: linear-gradient(135deg, rgb(25, 25, 25), rgb(2, 70, 2));
+  text-align: center;
+  padding: 100px 20px;
+  color: white;
+  animation: fadeInUp 1.2s ease;
+}
+
+.cta h2 {
+  font-size: 40px;
+  color: rgb(63, 255, 63);
+}
+
+.cta p {
+  margin: 20px 0;
+  color: silver;
+}
+
+.cta button {
+  padding: 12px 30px;
+  font-size: 18px;
+  background-color: rgb(46, 255, 78);
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cta button:hover {
+  background-color: transparent;
+  border: 2px solid white;
+  color: rgb(63, 255, 63);
+  transform: scale(1.05);
+}
+/* ========== REVIEW PAGE ========== */
+.reviewHero {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+              url('review-bg.jpg') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+.reviews {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 100px 20px;
+  animation: fadeInUp 1.2s ease;
+}
+
+.reviewCard {
+  width: 280px;
+  background-color: rgb(25, 25, 26);
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 10px;
+  transition: 0.4s ease;
+  animation: fadeIn 1.2s ease;
+}
+
+.reviewCard:hover {
+  transform: translateY(-10px) scale(1.05);
+  background-color: black;
+  box-shadow: 0 4px 15px rgba(60, 255, 60, 0.2);
+}
+
+.reviewCard img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgb(60, 255, 60);
+  margin-bottom: 15px;
+}
+
+.reviewCard h2 {
+  color: rgb(63, 255, 63);
+  font-size: 20px;
+}
+
+.reviewCard .stars {
+  color: gold;
+  margin: 8px 0;
+}
+
+.reviewCard p {
+  color: silver;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Leave Review Section */
+.leaveReview {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: rgb(12, 12, 20);
+  animation: fadeInUp 1.3s ease;
+}
+
+.leaveReview h2 {
+  color: rgb(63, 255, 63);
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.leaveReview p {
+  color: silver;
+  margin-bottom: 30px;
+}
+
+.leaveReview form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.leaveReview input,
+.leaveReview textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+.leaveReview button {
+  padding: 12px 30px;
+  background-color: rgb(46, 255, 78);
+  color: black;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.leaveReview button:hover {
+  background-color: transparent;
+  border: 2px solid white;
+  color: rgb(63, 255, 63);
+  transform: scale(1.05);
+}
+/* ========== DIET PLAN PAGE ========== */
+.dietHero {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+              url('diet-bg.jpg') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+.dietHero .heroText h1 {
+  font-size: 64px;
+  color: rgb(66, 255, 66);
+}
+
+.dietHero .heroText span {
+  color: rgb(55, 255, 55);
+}
+
+.dietHero .heroText p {
+  color: silver;
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+/* Diet Cards Section */
+.dietPlans {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 80px 20px;
+  animation: fadeInUp 1.2s ease;
+}
+
+.dietCard {
+  background-color: rgb(25,25,26);
+  width: 260px;
+  padding: 30px 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.4s ease;
+  animation: fadeIn 1.2s ease;
+}
+
+.dietCard i {
+  font-size: 40px;
+  color: rgb(46,255,78);
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+}
+
+.dietCard h2 {
+  color: rgb(63,255,63);
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.dietCard p {
+  color: silver;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.dietCard button {
+  padding: 10px 25px;
+  font-size: 16px;
+  background-color: rgb(46,255,78);
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dietCard button:hover {
+  background-color: transparent;
+  border: 2px solid white;
+  color: rgb(63,255,63);
+  transform: scale(1.05);
+}
+
+.dietCard:hover i {
+  transform: rotate(10deg) scale(1.2);
+}
+
+.dietCard:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 4px 15px rgba(46,255,78,0.2);
+}
+
+/* Nutrition Tips Section */
+.nutritionTips {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: rgb(12,12,20);
+  animation: fadeInUp 1.2s ease;
+}
+
+.nutritionTips h2 {
+  color: rgb(63,255,63);
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.nutritionTips ul {
+  list-style: none;
+  max-width: 600px;
+  margin: auto;
+  padding: 0;
+}
+
+.nutritionTips ul li {
+  background-color: rgb(25,25,26);
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 6px;
+  color: silver;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.nutritionTips ul li:hover {
+  background-color: rgb(46,255,78);
+  color: black;
+  transform: scale(1.03);
+}
+/* ========== WORKOUT PAGE ========== */
+.workoutHero {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+              url('workout-bg.jpg') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+.workoutHero .heroText h1 {
+  font-size: 64px;
+  color: rgb(66, 255, 66);
+}
+
+.workoutHero .heroText span {
+  color: rgb(55, 255, 55);
+}
+
+.workoutHero .heroText p {
+  color: silver;
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+/* Workout Cards Section */
+.workoutSection {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 80px 20px;
+  animation: fadeInUp 1.2s ease;
+}
+
+.workoutCard {
+  background-color: rgb(25,25,26);
+  width: 260px;
+  padding: 30px 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.4s ease;
+  animation: fadeIn 1.2s ease;
+}
+
+.workoutCard i {
+  font-size: 40px;
+  color: rgb(46,255,78);
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+}
+
+.workoutCard h2 {
+  color: rgb(63,255,63);
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.workoutCard p {
+  color: silver;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.workoutCard button {
+  padding: 10px 25px;
+  font-size: 16px;
+  background-color: rgb(46,255,78);
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.workoutCard button:hover {
+  background-color: transparent;
+  border: 2px solid white;
+  color: rgb(63,255,63);
+  transform: scale(1.05);
+}
+
+.workoutCard:hover i {
+  transform: rotate(10deg) scale(1.2);
+}
+
+.workoutCard:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 4px 15px rgba(46,255,78,0.2);
+}
+/* ========== LOGIN / SIGN UP PAGE ========== */
+.loginHero {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+              url('fitness-bg.jpg') center/cover no-repeat;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.loginHero .heroText h1 {
+  font-size: 50px;
+  color: rgb(66, 255, 66);
+}
+
+.loginHero .heroText span {
+  color: rgb(55, 255, 55);
+}
+
+.loginHero .heroText p {
+  margin-top: 15px;
+  color: silver;
+}
+
+/* Auth Forms Container */
+.authForms {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  animation: fadeInUp 1s ease;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 350px;
+}
+
+.formCard {
+  background-color: rgb(25,25,26);
+  padding: 30px 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(46,255,78,0.2);
+  transition: 0.4s ease;
+}
+
+.formCard h2 {
+  color: rgb(63,255,63);
+  margin-bottom: 20px;
+}
+
+.formCard input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+.formCard button {
+  margin-top: 15px;
+  width: 95%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: rgb(46,255,78);
+  color: black;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.formCard button:hover {
+  background-color: transparent;
+  border: 2px solid white;
+  color: rgb(63,255,63);
+  transform: scale(1.05);
+}
+
+.formCard p {
+  margin-top: 15px;
+  color: silver;
+}
+
+.formCard p span {
+  color: rgb(66,255,66);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.signUpCard {
+  display: none;
+}
